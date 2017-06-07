@@ -14,7 +14,7 @@
 
 4. clone a brandnew virlab
 
-`git clone `
+`git clone https://github.com/Peilin-Yang/virlab.git`
 
 2. Ownerships 
 

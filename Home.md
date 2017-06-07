@@ -29,6 +29,10 @@ rsync -az /var/www/html/UDSummer17/users/0 /var/www/html/virlab/users/
 rsync -az /var/www/html/UDSummer17/users/1 /var/www/html/virlab/users/
 ```
 
+8. Write permission change.
+
+`chmod -R g+w /var/www/html/virlab`
+
 
 ### Ownerships 
 

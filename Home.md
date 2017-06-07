@@ -27,7 +27,7 @@
 `rsync -az /var/www/html/UDSummer17/users/1 /var/www/html/virlab/users/`
 
 
-2. Ownerships 
+### Ownerships 
 
 Change `demo` to the real name of the system
 ```

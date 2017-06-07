@@ -24,7 +24,10 @@
 
 7. sync users folder.
 
-`rsync -az /var/www/html/UDSummer17/users/1 /var/www/html/virlab/users/`
+```
+rsync -az /var/www/html/UDSummer17/users/0 /var/www/html/virlab/users/
+rsync -az /var/www/html/UDSummer17/users/1 /var/www/html/virlab/users/
+```
 
 
 ### Ownerships 

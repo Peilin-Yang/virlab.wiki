@@ -16,6 +16,17 @@
 
 `git clone https://github.com/Peilin-Yang/virlab.git`
 
+5. change the users group in `conf/conf.php`.
+
+6. create a symbolink for the indexes.
+
+`ln -s /var/www/html/UDEXT17/index /var/www/html/virlab/index`
+
+7. sync users folder.
+
+`rsync -az /var/www/html/UDSummer17/users/1 /var/www/html/virlab/users/`
+
+
 2. Ownerships 
 
 Change `demo` to the real name of the system

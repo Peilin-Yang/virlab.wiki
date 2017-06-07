@@ -1,6 +1,10 @@
 ## Trouble Shooting
 
-1. Ownerships 
+1. www
+
+`sudo -iu www`
+
+2. Ownerships 
 
 Change `demo` to the real name of the system
 ```
